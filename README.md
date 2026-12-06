@@ -2,6 +2,8 @@
 
 Next-word prediction on ~3,000 famous quotes using a SimpleRNN and an LSTM (Keras/TensorFlow).
 
+![App screenshot](images/demo.png)
+
 ## Files
 - `RNN_project-2.ipynb` – preprocessing, tokenisation, training of both models
 - `lstm_model.h5` – trained LSTM
